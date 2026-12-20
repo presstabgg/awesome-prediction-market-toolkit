@@ -127,6 +127,7 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Pricing:** Prow charges 0% through Dec 2026, then 1% on trades except on predict.fun. Venue fees may apply.
   - **Phase:** live.
   - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
 - **[Press Tab](https://presstab.gg)**: Shows Polymarket and Kalshi prices side by side for esports matches (CS2, League of Legends, Valorant, Dota 2), next to live scores and streams, with price history and large-trade tracking.
   Read-only: no trading or wallet connection. Trade links to Polymarket carry a referral code.
   - **Best for:** following esports markets on both venues while watching the match.
